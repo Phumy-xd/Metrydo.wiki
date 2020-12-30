@@ -1,0 +1,3 @@
+Welcome to the Metrydo wiki!
+
+soon...
